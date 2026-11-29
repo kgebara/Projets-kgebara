@@ -10,4 +10,4 @@ Projets d'ingénierie présentés dans mon portfolio professionnel : énergie, a
 | --- | --- | --- | --- |
 | [Portail automatique : module Passage](portail-automatique/) | Automatisme, logique séquentielle | Verilog, Fizzim, Xilinx ISE | 2026 |
 
-Chaque dossier contient le code, les schémas et le compte rendu du projet.
+Chaque dossier contient le code et les schémas du projet. Les comptes rendus complets sont disponibles sur mon portfolio.

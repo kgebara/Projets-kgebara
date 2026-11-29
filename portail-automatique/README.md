@@ -5,7 +5,7 @@ Automate séquentiel synchrone qui suit le passage d'un véhicule à travers deu
 - **Cadre :** cours d'automatisme, Mines Paris (ISUPFERE), juin 2026
 - **Travail :** projet en équipes, mon équipe était responsable du module Passage
 - **Outils :** Fizzim (diagrammes d'états), Verilog, Xilinx ISE / ISim
-- **Compte rendu complet :** [CR_Portail_automatique_Passage.pdf](docs/CR_Portail_automatique_Passage.pdf)
+- **Compte rendu complet :** à télécharger sur mon portfolio (lien à venir)
 
 ## Le projet
 
@@ -48,7 +48,6 @@ portail-automatique/
 │   ├── Autopassage_V5.v       automate généré par fizzim.pl (version finale)
 │   └── Passage.v              module d'intégration (automate + temporisateur)
 └── docs/
-    ├── CR_Portail_automatique_Passage.pdf
     └── schemas/               schémas en PNG et en .drawio (modifiables sur app.diagrams.net)
 ```
 
