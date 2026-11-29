@@ -15,13 +15,9 @@ Le portail s'ouvre par radio ou par une clef. Il est découpé en trois parties,
 - **Danger** : arrête le mouvement si un obstacle est détecté ;
 - **Passage** : suit le véhicule une fois le portail ouvert, et envoie `Refermer` quand il est passé.
 
-![Architecture du portail](docs/schemas/fig_architecture.png)
-
 ## Le module Passage
 
 Le module regroupe l'automate `AutoPassage` et un temporisateur. Quand l'automate doit attendre, il envoie une impulsion `OnDelai`. Le temporisateur compte 10 périodes d'horloge, puis renvoie `finDelai`.
-
-![Module Passage](docs/schemas/fig_module_passage.png)
 
 ## L'automate AutoPassage
 
@@ -36,19 +32,15 @@ Le sens de passage se déduit de l'ordre de coupure des faisceaux (1 = faisceau 
 
 Si la séquence est perturbée, l'automate passe en Anomalie, attend que les deux faisceaux soient libres, puis lance une temporisation.
 
-![Diagramme d'états AutoPassage](docs/schemas/fig_autopassage.png)
-
 ## Contenu du dossier
 
 ```
 portail-automatique/
 ├── fizzim/
 │   └── Autopassage.fzm        diagramme d'états (Fizzim)
-├── verilog/
-│   ├── Autopassage_V5.v       automate généré par fizzim.pl (version finale)
-│   └── Passage.v              module d'intégration (automate + temporisateur)
-└── docs/
-    └── schemas/               schémas en PNG et en .drawio (modifiables sur app.diagrams.net)
+└── verilog/
+    ├── Autopassage_V5.v       automate généré par fizzim.pl (version finale)
+    └── Passage.v              module d'intégration (automate + temporisateur)
 ```
 
 Le fichier Verilog de l'automate est généré automatiquement à partir du diagramme Fizzim : toute modification se fait dans le diagramme, jamais dans le `.v`.
