@@ -2,7 +2,7 @@
 
 Automate séquentiel synchrone qui suit le passage d'un véhicule à travers deux faisceaux infrarouges, pour décider quand refermer un portail automatique.
 
-- **Cadre :** cours d'automatisme, Mines Paris (ISUPFERE), juin 2026
+- **Cadre :** cours d'automatisme, Mines Paris (formation d'ingénieur spécialité énergie), juin 2026
 - **Travail :** projet en équipes, mon équipe était responsable du module Passage
 - **Outils :** Fizzim (diagrammes d'états), Verilog, Xilinx ISE / ISim
 - **Compte rendu complet :** à télécharger sur mon portfolio (lien à venir)
